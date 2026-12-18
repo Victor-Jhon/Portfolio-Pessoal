@@ -57,7 +57,7 @@ Depois, abra <http://127.0.0.1:4173/> no navegador. O servidor local usa apenas 
 - [GitHub](https://github.com/Victor-Jhon)
 - [Instagram](https://www.instagram.com/victorjhon_/)
 - [QA Hub — projeto online](https://qahub-app.vercel.app/)
-- [Contato pelo WhatsApp](https://wa.me/5531975208688)
+- [Contato pelo WhatsApp](https://wa.me/5531975208688?text=Ol%C3%A1%2C%20tive%20acesso%20ao%20seu%20portf%C3%B3lio%20e%20queria%20saber%20mais%20algumas%20informa%C3%A7%C3%B5es%20sobre%20voc%C3%AA!%20Est%C3%A1%20dispon%C3%ADvel%20para%20conversar%20agora%3F)
 
 ## Publicação
 
