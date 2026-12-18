@@ -1,0 +1,54 @@
+:root {
+  --paper: #e9e8e3;
+  --white: #f8f7f3;
+  --ink: #202520;
+  --muted: #70756e;
+  --line: #dcddd5;
+  --green: #dce2d8;
+  --green-dark: #354d3c;
+  --lime: #b9784f;
+}
+
+body { background: var(--paper); color: var(--ink); }
+.panel { background: var(--white); }
+.brand, .main-nav a, .footer a { color: #343a34; }
+.brand-mark { border-color: #b9bdb3; }
+.brand-dot { color: #b9784f; }
+.availability-dot, .mini-dot { background: #637d62; box-shadow: 0 0 0 3px #e0e6dc; }
+.language-toggle { border-color: #cfd0c8; }
+.hero h1 em,
+.about h2 em,
+.projects-title-row h2 em,
+.journey-grid h2 em { color: #465f4b; }
+.contact h2 em { color: #d19a70; }
+.hero-art { background: radial-gradient(ellipse at 50% 48%, #e2e4dc 0, #f1f1eb 41%, #f8f7f3 72%); }
+.art-orbit { border-color: #d2d7ce; }
+.orbit-two { border-color: #e0e2dc; }
+.floating-note { border-color: #e2e1d9; color: #52584f; }
+.floating-note > span:first-child { color: #b9784f; }
+.check-badge { background: #e4e9df; color: #536d55; }
+.art-caption { border-color: #dcded6; }
+.button-dark, .project-links .button-dark { background: #354d3c; }
+.button-dark:hover, .project-links .button-dark:hover { background: #293c2f; }
+.text-link span:last-child, .underlined-link span:last-child { color: #687e60; }
+.underlined-link { border-color: #bfc4b9; }
+.fact-number { color: #9b684b; }
+.project-info h3 { color: #252b26; }
+.tag-list span { background: #f3f2ec; border-color: #e2e1d9; }
+.timeline-point { background: #627b5e; box-shadow: 0 0 0 4px #e8ece4; }
+.timeline-item h3 { color: #303830; }
+.contact { background: #242a25; }
+.contact .eyebrow-line { background: #a0785c; }
+.contact-symbol { color: #c58a62; }
+.button-light { background: #f0eee7; color: #252a25; }
+.button-light:hover { background: #e0e3d9; }
+.button-whatsapp { color: #eef2e9; border-color: #ffffff35; background: #ffffff0d; }
+.button-whatsapp:hover { background: #ffffff19; }
+.hero-socials a, .footer-links a { border-color: #d8d9d1; background: #f8f7f3; color: #344336; }
+.hero-socials a:hover, .footer-links a:hover { border-color: #aebca8; background: #edf0e9; }
+.project-links .text-link { border-color: #cdd3c8; }
+.project-links .text-link:hover { border-color: #aebca8; background: #eff1eb; }
+
+@media (max-width: 680px) {
+  .panel { border-radius: 19px; }
+}

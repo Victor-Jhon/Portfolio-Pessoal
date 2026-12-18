@@ -1,0 +1,107 @@
+/* Stronger, clear call-to-action styling for social and contact links. */
+.hero-socials a,
+.footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #e5e7df;
+  border-radius: 999px;
+  padding: 8px 11px;
+  background: #fff;
+  color: #3f473a;
+  font-size: 10px;
+  font-weight: 600;
+  transition: background .2s, border-color .2s, transform .2s, box-shadow .2s;
+}
+.hero-socials a:hover,
+.footer-links a:hover {
+  transform: translateY(-2px);
+  border-color: #b9c9ad;
+  background: #f1f6ed;
+  box-shadow: 0 5px 14px #52634712;
+}
+.project-links .button-dark {
+  background: #4e6744;
+  box-shadow: 0 7px 18px #526d4528;
+}
+.project-links .button-dark:hover { background: #3e5536; }
+.project-links .text-link {
+  border: 1px solid #dfe5d9;
+  border-radius: 999px;
+  padding: 11px 14px;
+  font-weight: 600;
+  transition: border-color .2s, background .2s, transform .2s;
+}
+.project-links .text-link:hover {
+  transform: translateY(-2px);
+  border-color: #b7c8aa;
+  background: #f3f7f0;
+}
+.contact-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.contact .button-light { box-shadow: 0 8px 22px #0002; }
+.button-whatsapp {
+  color: #eaf5e8;
+  border: 1px solid #ffffff35;
+  background: #ffffff0d;
+}
+.button-whatsapp:hover { background: #ffffff19; }
+.whatsapp-icon { color: #9ed28b; font-size: 15px; }
+.hero-portrait .portrait-frame {
+  position: relative;
+  z-index: 1;
+  width: clamp(205px, 23vw, 270px);
+  height: clamp(300px, 32vw, 365px);
+  overflow: hidden;
+  border: 7px solid #fff;
+  border-radius: 14px;
+  background: #e7e3dc;
+  box-shadow: 0 24px 55px #42483920;
+  transform: rotate(-2deg);
+  transition: transform .3s, box-shadow .3s;
+}
+.hero-portrait .portrait-frame:hover {
+  transform: rotate(0) translateY(-3px);
+  box-shadow: 0 30px 62px #42483929;
+}
+.hero-portrait .portrait-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 38%;
+  border-radius: 8px;
+}
+.hero-portrait .art-label { top: 8%; right: 4%; }
+.hero-portrait .art-caption { left: 10%; right: 10%; }
+.project-visual-real {
+  background: #0a101b;
+}
+.project-visual-real::before,
+.project-visual-real::after {
+  border-color: #b2cefa20;
+}
+.project-visual-real .project-brand { color: #f2f5fc; }
+.project-visual-real .project-brand > span:last-child { color: #9bc8ff; }
+.project-visual-real .project-live,
+.project-visual-real .project-visual-caption { color: #a7b5ca; }
+.project-visual-real .project-live i { background: #78b4ff; box-shadow: 0 0 0 3px #78b4ff24; }
+.project-screenshots { position: relative; z-index: 1; flex: 1; min-height: 0; margin: 15px 2px 13px; }
+.project-screenshots a { position: absolute; display: block; overflow: hidden; border: 1px solid #9fb9df4a; border-radius: 9px; background: #060b13; box-shadow: 0 15px 38px #0008; transition: transform .25s, box-shadow .25s; }
+.project-screenshots a:hover { transform: translateY(-4px) scale(1.015); box-shadow: 0 20px 45px #000a; }
+.project-screenshots img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+.screenshot-main { top: 1%; left: 2%; width: 83%; height: 77%; }
+.screenshot-dashboard { right: 1%; bottom: 0; width: 77%; height: 61%; }
+@media (max-width: 680px) {
+  .hero-socials { gap: 8px; }
+  .hero-socials a { padding: 7px 9px; font-size: 9px; }
+  .contact-actions { align-items: flex-start; flex-direction: column; gap: 10px; }
+  .footer-links { flex-wrap: wrap; }
+  .footer-links a { padding: 7px 9px; }
+  .project-screenshots { margin: 13px 0; }
+  .project-screenshots a { border-radius: 6px; }
+  .screenshot-main { width: 86%; height: 76%; }
+  .screenshot-dashboard { width: 78%; height: 60%; }
+  .hero-portrait .portrait-frame { width: 218px; height: 305px; }
+  .hero-portrait .art-label { top: 6%; right: 1%; }
+  .hero-portrait .art-caption { left: 6%; right: 6%; }
+}
