@@ -48,4 +48,4 @@ Na raiz do projeto, executar `node .dev-server.cjs` e abrir <http://127.0.0.1:41
 
 ## Publicação
 
-Os arquivos são compatíveis com hospedagem estática. Manter `index.html` na raiz publicada e incluir a pasta `assets/` e os três arquivos CSS/JS. A pasta local ainda pode precisar ser conectada ao repositório GitHub de Victor antes do primeiro envio.
+Os arquivos são compatíveis com hospedagem estática. Manter `index.html` na raiz publicada e incluir a pasta `assets/` e os três arquivos CSS/JS. Este diretório já foi inicializado como repositório Git na branch `main` e possui um commit inicial. Antes do primeiro envio, conectar um repositório remoto do GitHub de Victor; a sessão que preparou este projeto não tinha uma conta GitHub autenticada nem um remoto configurado.
