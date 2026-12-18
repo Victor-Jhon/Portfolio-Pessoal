@@ -45,7 +45,7 @@ document.querySelectorAll('[data-lightbox]').forEach((link) => {
     const thumbnail = link.querySelector('img');
     lightboxImage.src = link.href;
     lightboxImage.alt = thumbnail.alt;
-    lightboxCaption.textContent = thumbnail.alt;
+    lightboxCaption.textContent = translations[currentLanguage].lightboxCaption;
     imageLightbox.showModal();
     document.getElementById('lightboxClose').focus();
   });
@@ -53,4 +53,10 @@ document.querySelectorAll('[data-lightbox]').forEach((link) => {
 document.getElementById('lightboxClose').addEventListener('click', () => imageLightbox.close());
 imageLightbox.addEventListener('click', (event) => {
   if (event.target === imageLightbox) imageLightbox.close();
+});
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && imageLightbox.open) {
+    event.preventDefault();
+    imageLightbox.close();
+  }
 });
