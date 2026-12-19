@@ -44,11 +44,33 @@ body { background: var(--paper); color: var(--ink); }
 .button-light:hover { background: #e0e3d9; }
 .button-whatsapp { color: #eef2e9; border-color: #ffffff35; background: #ffffff0d; }
 .button-whatsapp:hover { background: #ffffff19; }
-.hero-socials a, .footer-links a { border-color: #d8d9d1; background: #f8f7f3; color: #344336; }
-.hero-socials a:hover, .footer-links a:hover { border-color: #aebca8; background: #edf0e9; }
+.hero-socials a, .footer-links a {
+  min-height: 40px;
+  padding: 10px 15px;
+  border: 1px solid #354d3c;
+  border-radius: 999px;
+  background: #354d3c;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  box-shadow: 0 4px 12px #253b2d24;
+  transition: background .2s, border-color .2s, color .2s, transform .2s, box-shadow .2s;
+}
+.hero-socials a:hover, .footer-links a:hover {
+  transform: translateY(-2px);
+  border-color: #9b684b;
+  background: #9b684b;
+  color: #fff;
+  box-shadow: 0 7px 16px #49332430;
+}
+.hero-socials a:focus-visible, .footer-links a:focus-visible {
+  outline: 3px solid #b9784f;
+  outline-offset: 3px;
+}
 .project-links .text-link { border-color: #cdd3c8; }
 .project-links .text-link:hover { border-color: #aebca8; background: #eff1eb; }
 
 @media (max-width: 680px) {
   .panel { border-radius: 19px; }
+  .hero-socials a, .footer-links a { min-height: 42px; padding: 10px 13px; }
 }
